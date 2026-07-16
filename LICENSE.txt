@@ -1,0 +1,11 @@
+Copyright (c) 2026, Nix Robot
+
+Permission to use, copy, modify, and/or distribute this software for any purpose 
+without fee is hereby granted, provided that redistributions of source code 
+retain the above copyright notice, the URL https://nixrobot.pages.dev, and this condition.
+
+THIS SOFTWARE IS PROVIDED "AS IS" AND WITHOUT ANY EXPRESS OR IMPLIED WARRANTIES, 
+INCLUDING, WITHOUT LIMITATION, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND 
+FITNESS FOR A PARTICULAR PURPOSE.
+
+This license does not apply to the closed-source files of this project.
