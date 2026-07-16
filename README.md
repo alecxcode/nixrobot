@@ -13,7 +13,7 @@ The machine can walk with several gaits, sit on the ground and stand up from the
 It can also stand up from the fallen state (if installed an accelerometer or IMU), detect objects and distances to obstacles (if installed camera or ultrasonic sensor), speak (if installed a speaker), recognise audio (if installed microphone) and more.
 
 ### Purpose of this document
-This project is a blueprint to build and program a robot that have two legs, similar to humans. It is aimed at teaching and learning robotics, as wells as at experiments with gaits and robotic intelligence.  
+This project is a blueprint to build and program a robot that have two legs, similar to humans. It is aimed at teaching and learning robotics, as well as at experiments with gaits and robotic intelligence.  
 Here, we discuss how to build the machine and develop its software.  
 As the project is partially open, the page gives some open materials and links to useful resources.
 
@@ -127,7 +127,7 @@ runCommand();
 
 
 
-## Additioanl Info
+## Additional Info
 Here, you can observe the [preview of the robotic building guide](https://nixrobot.pages.dev/pdf/build-biped-robot.pdf).  
 Want more info? [Contact the author](https://nixrobot.pages.dev/contact.html).
 
